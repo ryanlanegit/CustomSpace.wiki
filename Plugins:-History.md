@@ -1,12 +1,16 @@
+
 # History
 
-A replacement for the History button with a dropdown for all related activities.
+A replacement for a Work Item's History button with a drop-down for all related Activities.
 
-![](https://github.com/ryanlanegit/CustomSpace/Scripts/forms/predefined/history/example.gif)
+[[https://github.com/ryanlanegit/CustomSpace/blob/master/Scripts/forms/predefined/history/example.gif|alt=Example]]
 
-## Installing
+## Installation
 
-There are several options for installing this customization.
+There are several options for installing this customization:
+* [IIS Redirect](#iis-redirect)
+* [RequireJS Redirect](#requirejs-redirect)
+* [Out-Of-The-Box File Replacement](#file-replacement) (**Unrecommended**)
 
 ### IIS Redirect
 
@@ -43,7 +47,7 @@ MACHINE/WEBROOT/APPHOST/CiresonPortal/scripts/forms/                         | f
     "CustomSpace/Scripts/forms/predefined/history/controller", // "forms/predefined/history/controller",
 ```
 
-### File Replacement (Unrecommended)
+### File Replacement
 
 1. Replace the original Cireson files with custom [controller.js](controller.js) and [view.html](view.html).
 
@@ -61,4 +65,3 @@ MACHINE/WEBROOT/APPHOST/CiresonPortal/scripts/forms/predefined/history       | c
 ```javascript
     "text!CustomSpace/Scripts/forms/predefined/history/view.html"
 ```
- 
