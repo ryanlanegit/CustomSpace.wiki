@@ -1,5 +1,5 @@
 * [Home](Home)
-  * [Building](Building)
+* [Building](Building)
   * [Automating](Building%3A-Automating)
   * [Command Line](Building%3A-Command-Line)
   * [Template](Building%3A-Template)
